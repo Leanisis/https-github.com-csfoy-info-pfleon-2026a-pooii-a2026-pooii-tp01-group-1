@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
 class FormPrincipale
 class FormSaisie
@@ -36,3 +37,4 @@ DepotJson --> LecteurJson : lit et valide
 RequeteLot --> IStrategieTri
 TriParNumero ..|> IStrategieTri
 TriSecondaire ..|> IStrategieTri
+```
